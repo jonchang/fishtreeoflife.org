@@ -17,12 +17,12 @@
     "budget": "node scripts/check-budget.mjs dist"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^7.4.13"
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "html-validate": "^11.24.0",
+    "html-validate": "^11.25.0",
     "typescript": "^6.0.3"
   }
 }
