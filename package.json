@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "html-validate": "^11.26.0",
+    "html-validate": "^11.27.0",
     "typescript": "^6.0.3"
   }
 }
