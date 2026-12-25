@@ -18,11 +18,11 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
-    "astro": "^7.5.2"
+    "astro": "^7.5.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "html-validate": "^11.29.0",
+    "html-validate": "^11.30.0",
     "typescript": "^6.0.3"
   }
 }
